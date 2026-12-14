@@ -22,7 +22,7 @@
     <td style="border:none; padding:0;">
       <img height="275" src="https://i.pinimg.com/736x/fe/b5/d3/feb5d3ea07acdfc5ce88c633c4a4bb2d.jpg" />
       <br/>
-      <img height="275" src="https://borkormee.com/wp-content/uploads/2024/09/460660466_1087923646232713_8105665084595842207_n-1024x576.jpg" />
+      <img height="480" src="https://i.pinimg.com/1200x/8e/58/25/8e58254978b7b0287c7cd369f387c8e3.jpg" />
     </td>
   </tr>
 </table>
